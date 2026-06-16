@@ -30,8 +30,4 @@ Scikit-learn
 
 Jupyter Notebook
 
-Recall
-F1-Score
-Confusion Matrix
-ROC Curve
-AUC Score
+
